@@ -1,0 +1,50 @@
+[
+    {
+        "id": "p1",
+        "name": "Macaron Signature Or",
+        "category": "Macarons",
+        "price": 4.5,
+        "description": "Un macaron délicat à la feuille d'or, cœur ganache vanille de Tahiti.",
+        "image": "https://images.unsplash.com/photo-1569864358441-9d581a1bb353?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+        "id": "p2",
+        "name": "Éclair au Chocolat Belge",
+        "category": "Viennoiseries",
+        "price": 6.0,
+        "description": "Pâte à chou légère, crème pâtissière onctueuse au chocolat noir 70%.",
+        "image": "https://images.unsplash.com/photo-1621236304845-d41933ba962a?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+        "id": "p3",
+        "name": "Tartelette aux Fruits d'Été",
+        "category": "Tartes",
+        "price": 7.5,
+        "description": "Sablé pur beurre, crème légère et assortiment de baies fraîches.",
+        "image": "https://images.unsplash.com/photo-1519915028121-7d3463d20b13?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+        "id": "p4",
+        "name": "Croissant Diamond Feuilleté",
+        "category": "Petit-Déjeuner",
+        "price": 3.8,
+        "description": "Le classique revisité avec 48h de fermentation et beurre de baratte.",
+        "image": "https://images.unsplash.com/photo-1555507036-ab1fdb035e0c?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+        "id": "p5",
+        "name": "Saint-Honoré Prestige",
+        "category": "Gâteaux",
+        "price": 8.5,
+        "description": "Feuilletage caramélisé, crème chiboust et choux craquelins.",
+        "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+        "id": "p6",
+        "name": "Paris-Brest Praliné",
+        "category": "Gâteaux",
+        "price": 7.8,
+        "description": "Couronne de choux craquelés, crème mousseline praliné noisette intense.",
+        "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&q=80&w=800"
+    }
+]
